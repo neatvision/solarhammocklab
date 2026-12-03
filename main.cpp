@@ -25,16 +25,6 @@ void geometric_sum() {
     (void)acc;
 }
 
-void digit_product() {
-    int n = 2345;
-    int product = 1;
-    while (n > 0) {
-        product *= (n % 10);
-        n /= 10;
-    }
-    (void)product;
-}
-
 void greatest_divisor() {
     int a = 48, b = 18;
     while (b != 0) {
@@ -55,17 +45,20 @@ void swap_values() {
 }
 
 extern "C" int subtle_hollow();
-extern void cedar_signal();
-extern void radiant_beacon();
+extern "C" void quiet_spruce();
+extern "C" void placid_hollow();
+extern "C" void verdant_marble();
+extern "C" void still_compass();
 
 int main() {
     collect_triples();
     is_prime();
     geometric_sum();
-    digit_product();
     greatest_divisor();
     swap_values();
-    cedar_signal();
-    radiant_beacon();
+    quiet_spruce();
+    placid_hollow();
+    verdant_marble();
+    still_compass();
     return subtle_hollow();
 }
